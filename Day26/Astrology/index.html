@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astrology Prediction</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="parent">
+  <div class="heading"> <div id="logo">🔮</div> 
+  <h2>Astrology Insights</h2>
+  </div>
+  
+  <form id="astroForm">
+    <label for="firstName">First Name:</label><br>
+    <input type="text" id="firstName" name="firstName" required><br><br>
+
+    <label for="surname">Surname:</label><br>
+    <input type="text" id="surname" name="surname" required><br><br>
+
+    <label for="day">Day (DD):</label><br>
+    <input type="number" id="day" name="day" min="1" max="31" required><br><br>
+
+    <label for="month">Month (MM):</label><br>
+    <input type="number" id="month" name="month" min="1" max="12" required><br><br>
+
+    <label for="year">Year (YYYY):</label><br>
+    <input type="number" id="year" name="year" min="1900" max="2100" required><br><br>
+
+    <button type="submit">Get Prediction ✨</button>
+  </form>
+
+  <div id="result"></div>
+
+  </div>
+
+
+  <script src="./first.js"></script>
+</body>
+</html>
